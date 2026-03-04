@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>TFT AI Assistant</title>
+  <link rel="stylesheet" href="styles/overlay.css">
+</head>
+<body>
+  <div class="overlay-container" id="app">
+    <!-- 标题栏（可拖拽） -->
+    <div class="title-bar" id="titleBar">
+      <span class="title-icon">🎮</span>
+      <span class="title-text">TFT AI 助手</span>
+      <div class="title-controls">
+        <button id="btnMinimize" class="ctrl-btn" title="最小化">─</button>
+        <button id="btnClose" class="ctrl-btn close" title="隐藏 (Cmd+Shift+T)">✕</button>
+      </div>
+    </div>
+
+    <!-- 状态栏 -->
+    <div class="status-bar" id="statusBar">
+      <div class="status-item">
+        <span class="label">阶段</span>
+        <span class="value" id="valStage">--</span>
+      </div>
+      <div class="status-item">
+        <span class="label">等级</span>
+        <span class="value" id="valLevel">--</span>
+      </div>
+      <div class="status-item">
+        <span class="label">金币</span>
+        <span class="value gold" id="valGold">--</span>
+      </div>
+      <div class="status-item">
+        <span class="label">血量</span>
+        <span class="value hp" id="valHP">--</span>
+      </div>
+    </div>
+
+    <!-- 建议列表 -->
+    <div class="advice-section">
+      <div class="section-header">💡 建议</div>
+      <div id="adviceList" class="advice-list">
+        <div class="advice-empty">等待连接后端...</div>
+      </div>
+    </div>
+
+    <!-- 羁绊展示 -->
+    <div class="traits-section">
+      <div class="section-header">🔗 羁绊</div>
+      <div id="traitsList" class="traits-list">
+        <div class="advice-empty">--</div>
+      </div>
+    </div>
+
+    <!-- 连接状态 -->
+    <div class="connection-bar">
+      <span class="dot" id="connDot"></span>
+      <span id="connText">未连接</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

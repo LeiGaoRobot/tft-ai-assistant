@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFT AI Assistant Overlay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="overlay-container">
+        <!-- 头部状态栏 -->
+        <header id="status-bar">
+            <div class="status-indicator">
+                <span id="connection-dot" class="dot red"></span>
+                <span id="connection-text">已断开连接</span>
+            </div>
+            <div class="game-info">
+                <span id="stage-info">阶段: --</span>
+                <span id="phase-info">--</span>
+            </div>
+        </header>
+
+        <!-- 建议模块容器 -->
+        <main id="advice-container">
+            <!-- 动态生成的建议卡片将渲染在这里 -->
+            <div class="placeholder">等待游戏数据...</div>
+        </main>
+    </div>
+
+    <!-- 模版：单条建议卡片 -->
+    <template id="advice-template">
+        <div class="advice-card">
+            <div class="card-header">
+                <span class="category-badge">种类</span>
+                <span class="priority-stars">★★★</span>
+            </div>
+            <div class="card-body">
+                <h3 class="message">建议正文</h3>
+                <p class="detail">建议详情</p>
+            </div>
+        </div>
+    </template>
+
+    <script src="app.js"></script>
+</body>
+</html>
